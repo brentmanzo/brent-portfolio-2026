@@ -42,3 +42,7 @@ next-env.d.ts
 
 #local refs
 my-todo.txt*
+
+
+# claude code personal settings
+.claude/settings.local.json
