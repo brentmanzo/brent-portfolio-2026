@@ -23,29 +23,26 @@ export default function Experience({
 
   return (
     <section
-      className="content-section"
+      className="section well"
       id="experience"
       aria-labelledby="experience-title"
     >
-      <div className="section-inner">
-        <div className="section-heading">
-          <p className="eyebrow">Professional background</p>
-          <h2 id="experience-title">
-            Experience<span aria-hidden="true">.</span>
-          </h2>
-        </div>
+      <div className="container experience-layout">
+        <h2 id="experience-title">Experience</h2>
         {newestFirst.length > 0 && (
           <ol className="experience-list">
             {newestFirst.map((record) => (
               <li className="experience-item" key={record.id}>
-                <div className="experience-dates">
-                  {displayDate(record.startDate)} —{" "}
-                  {record.endDate ? displayDate(record.endDate) : "Present"}
-                </div>
-                <div className="experience-details">
+                <div>
                   <h3>{record.title}</h3>
+                  <p className="meta">
+                    {displayDate(record.startDate)} to{" "}
+                    {record.endDate ? displayDate(record.endDate) : "Present"}
+                  </p>
+                </div>
+                <div>
                   <p className="experience-employer">{record.employer}</p>
-                  <p className="experience-location">{record.location}</p>
+                  <p className="meta">{record.location}</p>
                   <p className="experience-description">{record.description}</p>
                 </div>
               </li>
