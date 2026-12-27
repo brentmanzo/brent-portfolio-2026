@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Barlow, Sofia_Sans_Extra_Condensed } from "next/font/google";
 import "./globals.css";
 import Header from "./components/Header";
 import { portfolioContent } from "../lib/portfolio-content";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const sofia = Sofia_Sans_Extra_Condensed({
+  variable: "--font-sofia",
+  weight: ["200", "400"],
+  subsets: ["latin"],
+});
+
+const barlow = Barlow({
+  variable: "--font-barlow",
+  weight: ["300", "400"],
   subsets: ["latin"],
 });
 
@@ -23,8 +30,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={geistSans.variable}>
+    <html lang="en" className={`${sofia.variable} ${barlow.variable}`}>
+      <body>
         <a className="skip-link" href="#main-content">
           Skip to content
         </a>
