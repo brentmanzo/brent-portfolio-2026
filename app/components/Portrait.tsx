@@ -13,8 +13,10 @@ export default function Portrait({ profile }: { profile: Profile }) {
         <Image
           src={profile.portraitImage}
           alt={profile.portraitAlt ?? ""}
-          width={240}
-          height={240}
+          width={1456}
+          height={1456}
+          preload
+          fetchPriority="high"
           unoptimized
           onError={() => setImageFailed(true)}
         />
