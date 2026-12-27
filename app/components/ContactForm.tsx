@@ -53,22 +53,21 @@ export default function ContactForm({ ownerEmail }: { ownerEmail: string }) {
 
   return (
     <section
-      className="content-section contact-section"
+      className="section well"
       id="contact"
       aria-labelledby="contact-title"
     >
-      <div className="section-inner contact-layout">
-        <div className="section-heading">
-          <p className="eyebrow">Have an idea in mind?</p>
-          <h2 id="contact-title">
-            Let&apos;s connect<span aria-hidden="true">.</span>
-          </h2>
-          <p>Share a little about what you are working on.</p>
+      <div className="container contact-layout">
+        <div className="contact-intro">
+          <h2 id="contact-title">Let’s connect</h2>
+          <p className="lead">
+            Have an idea in mind? Share a little about what you are working on.
+          </p>
           <a className="direct-email" href={`mailto:${ownerEmail}`}>
-            {ownerEmail} <span aria-hidden="true">↗</span>
+            {ownerEmail}
           </a>
         </div>
-        <div className="contact-form-wrap">
+        <div>
           <form className="contact-form" noValidate onSubmit={handleSubmit}>
             {Object.keys(errors).length > 0 && (
               <p className="form-error-summary" role="alert">
@@ -131,10 +130,10 @@ export default function ContactForm({ ownerEmail }: { ownerEmail: string }) {
                 </p>
               )}
             </div>
-            <button className="submit-button" type="submit">
-              Send <span aria-hidden="true">↗</span>
+            <button className="btn" type="submit">
+              Send
             </button>
-            <p className="form-note">
+            <p className="meta">
               This will open your email app to deliver your message/inquiry.
             </p>
           </form>
