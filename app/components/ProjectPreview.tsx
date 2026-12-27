@@ -19,8 +19,8 @@ export default function ProjectPreview({ project }: { project: Project }) {
         <Image
           src={project.previewImage}
           alt={project.previewAlt ?? ""}
-          width={640}
-          height={400}
+          width={1280}
+          height={720}
           unoptimized
           onError={() => setImageFailed(true)}
         />

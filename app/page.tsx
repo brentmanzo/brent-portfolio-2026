@@ -13,9 +13,9 @@ export default function Home() {
       <Experience records={portfolioContent.experience} />
       <Certifications records={portfolioContent.certifications} />
       <ContactForm ownerEmail={portfolioContent.contact.email} />
-      <footer className="site-footer">
+      <footer className="container site-footer">
         <p>© {new Date().getFullYear()} {portfolioContent.profile.name}</p>
-        <a href="#home">Back to top ↑</a>
+        <a href="#home">Back to top</a>
       </footer>
     </main>
   );

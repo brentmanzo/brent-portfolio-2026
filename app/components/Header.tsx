@@ -18,13 +18,13 @@ export default function Header() {
 
   return (
     <header className="site-header">
-      <div className="header-inner">
+      <div className="container header-inner">
         <a
           className="wordmark"
           href="#home"
           aria-label={`${portfolioContent.profile.name}, home`}
         >
-          {initials}<span aria-hidden="true">.</span>
+          {initials}
         </a>
         <nav aria-label="Main navigation">
           <ul className="nav-list">

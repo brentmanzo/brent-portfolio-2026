@@ -23,7 +23,7 @@ There is no test suite. Run lint and build before calling a change done. `npm ru
 
 ## Conventions
 
-- Styling lives in `app/globals.css` as semantic classes (`.project-card`) built on CSS variables (`--accent`, `--surface`, `--muted`). Follow that pattern rather than introducing utility classes or one-off colors.
+- Styling lives in `app/globals.css` as semantic classes (`.project`) built on the tokens in `app/tokens.css` (`--color-accent`, `--color-paper-2`, `--space-lg`), with element defaults in `app/base.css`. Follow that pattern rather than introducing utility classes or one-off colors.
 - Images use `next/image` with `unoptimized`, which static export needs.
 - `.specify/memory/constitution.md` has the binding project principles: accessible semantic HTML, dark by default, purposeful motion that respects reduced-motion, minimal client JavaScript, and no new dependency without a clear user-facing benefit.
 - Check layout, navigation, control, and animation changes at mobile and desktop widths and with the keyboard.
